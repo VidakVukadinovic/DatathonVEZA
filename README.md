@@ -4,6 +4,15 @@
 
 Madrid's public bus operator, EMT, runs 2,210 buses and plans to make the fleet fully zero-emission. We modelled what that takes, line by line and depot by depot, and benchmarked Madrid against Brussels and Paris.
 
+## The product view
+
+| | |
+|---|---|
+| **User** | Planners at EMT Madrid and the city deciding how fast to electrify the bus fleet |
+| **Problem** | A 2030 target set top-down, without a line-by-line view of what it takes or what blocks it |
+| **Why it matters** | Buses take a year to buy, but a grid upgrade takes several years. Finding the real bottleneck early changes where money and time go first |
+| **What we built** | A decision tool: a reproducible model and scenarios, not just a report, so the numbers can be re-run when assumptions change |
+
 ## Key findings
 
 - **The power grid is the binding constraint, not buses or budget.** Charging the full fleet overnight needs **71 MW** with managed charging, against about **57 MW** of depot grid connections. Charging every bus at once, without management, would need 204 MW.
